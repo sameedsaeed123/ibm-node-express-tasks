@@ -1,0 +1,51 @@
+{
+  "books": {
+    "9780143127741": {
+      "isbn": "9780143127741",
+      "title": "The Martian",
+      "author": "Andy Weir",
+      "reviews": {
+        "alice": "Amazing survival story!",
+        "bob": "Fun and scientific."
+      }
+    },
+    "9780553386790": {
+      "isbn": "9780553386790",
+      "title": "A Game of Thrones",
+      "author": "George R. R. Martin",
+      "reviews": {}
+    },
+    "9780439064873": {
+      "isbn": "9780439064873",
+      "title": "Harry Potter and the Chamber of Secrets",
+      "author": "J.K. Rowling",
+      "reviews": {
+        "charlie": "Loved the magic!"
+      }
+    }
+  },
+  "users": {
+    "alice": {
+      "username": "alice",
+      "passwordHash": "",
+      "reviews": [
+        "9780143127741"
+      ]
+    },
+    "sameed": {
+      "username": "sameed",
+      "passwordHash": "$2a$10$lqulvYmKm/sQtlmyLnTNDOcCulbMBdqmhs/vjO9OXGYF4RMvtO6SG",
+      "reviews": []
+    },
+    "sameed1": {
+      "username": "sameed1",
+      "passwordHash": "$2a$10$6VCrhKVsqyQ3EBw9oOGpve5W5FOCS/QijVxV650ZWVVPyiBPHhwk6",
+      "reviews": []
+    },
+    "sameed12": {
+      "username": "sameed12",
+      "passwordHash": "$2a$10$TWbHK5suGdxFGGmvnhzXl.1qWjiUZtzOaPwuVVg3uTJT4S/mNOMSy",
+      "reviews": []
+    }
+  }
+}

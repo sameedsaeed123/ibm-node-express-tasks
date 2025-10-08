@@ -1,0 +1,25 @@
+{
+  "name": "nodeexpressibm",
+  "version": "1.0.0",
+  "description": "Book shop assignment with separate task files and Axios clients",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:dev": "nodemon server.js",
+    "client:task10": "node client/task10.js",
+    "client:task11": "node client/task11.js",
+    "client:task12": "node client/task12.js",
+    "client:task13": "node client/task13.js"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.2",
+    "express": "^4.18.2",
+    "git": "^0.1.5",
+    "jsonwebtoken": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
